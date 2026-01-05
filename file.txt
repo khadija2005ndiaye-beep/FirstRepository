@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Changement de file.txt dans master
+=======
+Changement de file.txt dans develop
+>>>>>>> develop
